@@ -4,7 +4,7 @@
   "iso": "IO",
   "name": "British Indian Ocean Territory"
  },
- "at": "2026-12-22T04:05:41Z",
+ "at": "2026-12-25T10:55:06Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,12 +13,12 @@
   {
    "file": "places/part-0001.json",
    "count": 389,
-   "bytes": 24859,
+   "bytes": 24860,
    "south": -7.4336,
    "north": -5.2143
   }
  ],
- "bytes": 24859,
+ "bytes": 24860,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
